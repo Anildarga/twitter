@@ -1,0 +1,12 @@
+{
+  "name": "twitter",
+  "version": "1.0.0",
+  "main": "api/science_bot.js",
+  "scripts": {
+    "start": "node api/science_bot.js"
+  },
+  "dependencies": {
+    "twitter-api-v2": "^1.17.0",
+    "node-fetch": "^2.6.7"
+  }
+}
