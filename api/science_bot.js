@@ -74,9 +74,10 @@ async function runBot() {
       await twitterClient.v1.tweet(caption);
       return "[OK] Text tweet posted.";
     }
-  } catch (err) {
-    return "[ERROR] " + err.message;
-  }
+ } catch (err) {
+  console.error("TWITTER ERROR:", err);
+  return "[ERROR] " + (err.message || JSON.stringify(err));
+}
 }
 
 if (require.main === module) {
